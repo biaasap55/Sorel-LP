@@ -294,24 +294,35 @@ body.lock{overflow:hidden}
 .about .intro{font-size:clamp(18px,1.7vw,20px);color:#fff}
 .about .turn{color:#fff;font-weight:600;font-size:clamp(17px,1.6vw,19px)}
 @media(max-width:880px){.about .photo{max-width:none!important;margin:0 calc(clamp(15px,2.9vw,34.6px)*-1);height:310px;overflow:hidden}.about .photo img{height:100%;width:auto;max-width:100%;margin:0 auto;object-fit:contain;object-position:50% 0}}
-.final{background:linear-gradient(180deg,var(--dark) 0,#3f0e09 clamp(52px,5.5vw,80px),#6b1209 clamp(110px,11vw,160px),#6b1209 calc(100% - clamp(70px,7vw,96px)),#3f0e09 calc(100% - clamp(38px,3.8vw,52px)),var(--dark) 100%);color:#fff;padding-top:clamp(110px,11vw,160px)!important;padding-bottom:clamp(70px,7vw,96px)!important}
+.final{background:linear-gradient(180deg,var(--dark) 0,#2e0d0a clamp(38px,3.8vw,52px),#4c0d08 clamp(70px,7vw,96px),#4c0d08 calc(100% - clamp(70px,7vw,96px)),#2e0d0a calc(100% - clamp(38px,3.8vw,52px)),var(--dark) 100%);color:#fff;padding-top:clamp(110px,11vw,150px)!important;padding-bottom:clamp(70px,7vw,96px)!important}
 .final .fg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
-.final h2{font-size:clamp(28px,3vw,36px);font-weight:600;letter-spacing:-.03em;line-height:1.15;margin:0 0 22px;max-width:18ch;text-wrap:balance}
-.final .ch{display:grid;gap:10px;margin-bottom:26px}
-.final .ch p{margin:0;line-height:1.45;font-weight:500;text-wrap:balance}
-.final .ch .a{font-size:16px;color:rgba(255,255,255,.55)}
-.final .ch .b{font-size:17px;color:rgba(255,255,255,.9)}
-.final .push{margin:0 0 22px;font-size:clamp(18px,1.6vw,20px);font-weight:700;letter-spacing:-.015em;line-height:1.35;color:#fff;max-width:34ch;text-wrap:balance}
-.final .meta{color:#fff;margin-bottom:18px}
-.final .meta span+span::before{background:#fff}
-.final .live::before{background:#fff;animation:none}
-.final .btn{display:flex;justify-content:space-between;width:100%;max-width:440px;background:var(--dark);color:#fff;min-height:58px;padding:14px 24px;font-size:16px}
-.final .btn:hover{background:#000}
+.final h2{font-size:clamp(30px,3.2vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.12;margin:0 0 28px;max-width:16ch}
+.final h2 .r{color:var(--red2)}
+.final .opts{margin:0 0 32px;display:grid;gap:14px;max-width:520px}
+.final .op{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:center}
+.final .op .ico{width:44px;height:44px;border-radius:8px;display:grid;place-items:center}
+.final .op p{margin:0;font-size:17px;line-height:1.45}
+.final .op.a .ico{background:rgba(0,0,0,.22);color:rgba(255,255,255,.45)}
+.final .op.a p{color:rgba(255,255,255,.5)}
+.final .op.b .ico{background:var(--red2);color:#fff}
+.final .op.b p{color:#fff;font-weight:600}
+.final .or{display:block;margin-left:60px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--red2)}
+.final .push{margin:0 0 28px;padding-left:16px;border-left:3px solid var(--red2);font-size:clamp(20px,1.9vw,23px);font-weight:400;line-height:1.35;letter-spacing:-.015em;color:#fff;max-width:30ch}
+.final .push b{font-weight:800}
+.final .info{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;align-items:center;row-gap:10px}
+.final .info li{display:flex;align-items:center;gap:8px;font-size:14px;color:#fff;padding:0 16px;border-left:1px solid rgba(255,255,255,.22)}
+.final .info li:first-child{padding-left:0;border-left:0}
+.final .info svg{width:18px;height:18px;opacity:.9}
+.final .info .ph{border:0;padding:0}
+.final .info .lv{background:var(--red2);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;padding:3px 7px;border-radius:3px}
+.final .btn{display:flex;justify-content:space-between;width:100%;max-width:460px;background:#fff;color:#4c0d08;min-height:58px;padding:14px 24px;font-size:17px}
+.final .btn:hover{background:#f1e9e6}
 .final .mark{margin:0;font-size:clamp(56px,8.4vw,118px);font-weight:900;letter-spacing:-.055em;line-height:.9;color:#f3efe8}
 .final .mark span{display:block}
 .final .mark .ly{color:#f3efe8}
 .final .mark i{font-style:normal;color:#1a1918}
-@media(max-width:860px){.final .fg{grid-template-columns:1fr;gap:36px}.final .mark{order:-1;font-size:10.6vw;line-height:.92}.final .mark span{display:inline}.final .mark .ly:first-of-type{display:inline}.final h2{max-width:none}.final .btn{max-width:none}}
+@media(max-width:860px){.final .fg{grid-template-columns:1fr;gap:32px}.final .mark{order:-1;font-size:10.6vw;line-height:.92}.final .mark span{display:inline}.final h2{max-width:none}.final .btn{max-width:none}}
+@media(max-width:460px){.final .info li{padding:0 9px;gap:6px;font-size:13px}.final .info svg{width:16px;height:16px}.final .info .lv{font-size:11px;padding:2px 6px}}
 .foot{background:var(--dark);color:#8a8783;font-size:14px;padding:28px 0}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
 .foot img{height:26px;width:auto}
@@ -526,13 +537,18 @@ body.lock{overflow:hidden}
   <div class="wrap">
     <div class="fg">
       <div class="fl">
-        <h2>Ce îți dorești să fie diferit în 2027?</h2>
-        <div class="ch">
-          <p class="a">Să ai o afacere mai mare, dar și mai multe responsabilități?</p>
-          <p class="b">Sau o afacere mai performantă, o echipă pe care te poți baza și mai mult timp pentru viața pe care îți dorești să o trăiești?</p>
+        <h2>Ce îți dorești să fie diferit în <span class="r">2027?</span></h2>
+        <div class="opts">
+          <div class="op a"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V14"/><path d="M10 20V9"/><path d="M16 20V12"/><path d="M21 4l-6 6-4-3-7 6"/></svg></span><p>Să ai o afacere mai mare, dar și mai multe responsabilități?</p></div>
+          <span class="or">sau</span>
+          <div class="op b"><span class="ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14.2c2.5.3 4.5 2.5 4.5 5.8"/></svg></span><p>O afacere mai performantă, o echipă pe care te poți baza și mai mult timp pentru viața pe care îți dorești să o trăiești?</p></div>
         </div>
-        <p class="push">Fă din 2027 anul în care afacerea ta crește, iar tu îți recâștigi timpul</p>
-        <div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span class="live">Online, LIVE</span></div>
+        <p class="push">Fă din <b>2027</b> anul în care afacerea ta crește, iar tu <b>îți recâștigi</b> timpul</p>
+        <ul class="info">
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="ph">[Data]</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span class="ph">[Ora României]</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></svg><span>Online,</span><span class="lv">LIVE</span></li>
+        </ul>
         <a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a>
       </div>
       <p class="mark" aria-hidden="true"><span>MORE</span> <span>BUSINESS<i>.</i></span> <span class="ly">LESS</span> <span class="ly">YOU<i>.</i></span></p>
