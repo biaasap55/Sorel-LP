@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>Webinar gratuit — More Business. Less You. — Sorel Radu</title>
 <meta name="description" content="Webinar gratuit pentru antreprenori cu echipe de 5–50 de oameni. Descoperă cei 6 pași prin care, în 90 de zile, poți construi o echipă autonomă care ia decizii și livrează rezultate — fără să pierzi controlul asupra afacerii.">
 <meta name="claude:search" content="Landing page pentru webinarul gratuit More Business. Less You. din 2027, adresat antreprenorilor și liderilor de companii cu echipe de 5–50 de oameni. Prezintă problema dependenței firmei de fondator, transformarea în 90 de zile, agenda webinarului, metodologia în 3 faze și 6 etape, testimoniale și butoane de înscriere. Design în stil MasterClass, cu hero întunecat, secțiuni alternante albe și negre și accent roșu.">
@@ -80,39 +83,33 @@ p{margin:0 0 1em}
 .mnav .bottom .btn{justify-content:center;width:100%;min-height:54px;font-size:16px}
 .mnav .bottom .meta{justify-content:center;color:var(--dmute);font-weight:500;font-size:13px}
 body.lock{overflow:hidden}
-.hero{position:relative;margin-top:-72px;padding-top:72px;overflow:hidden;background:var(--dark);color:#fff}
-.hero .wrap{position:relative;z-index:2;min-height:min(860px,100vh);display:flex;align-items:center;padding-top:clamp(24px,3.6vw,51.8px);padding-bottom:clamp(30px,3.6vw,46.1px)}
-.hero .txt{width:54%}
-.tag{display:inline-flex;align-items:center;gap:10px;line-height:1.4;font-size:13px;font-weight:600;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:7px 14px;border-radius:40px;margin-bottom:clamp(18px,2.4vw,26px)}
+.hero{margin-top:-72px;padding-top:72px;overflow:hidden;background:var(--dark);color:#fff}
+.hero .wrap{position:relative;z-index:2;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(30px,3.6vw,46.1px)}
+.hero .txt{max-width:680px}
+.hero-label{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dmute)}
 .hero h1{font-size:clamp(29.4px,3.1vw,43.2px);line-height:1.05;letter-spacing:-.03em;font-weight:800;max-width:17ch;color:#fff}
 .hero h1 em{font-style:normal;color:var(--red2)}
 .hero .sub{font-size:clamp(17px,1.5vw,19px);line-height:1.55;margin:clamp(18px,2.4vw,26px) 0 clamp(22px,2.8vw,30px);max-width:46ch;color:#e9e6e2}
-.mb{margin:clamp(22px,2.8vw,30px) 0;padding-left:18px;border-left:2px solid var(--red2)}
-.mb b{display:block;font-size:15px;font-weight:800;letter-spacing:.02em}
-.mb b i{font-style:normal;color:var(--red2)}
-.mb span{display:block;font-size:15px;color:var(--dmute);line-height:1.5;margin-top:4px}
-.hero .meta{margin-bottom:22px;color:#fff}
-.hero figure{position:absolute;z-index:1;top:0;right:0;bottom:0;width:60%;margin:0}
-.hero figure img{width:100%;height:100%;object-fit:cover;object-position:60% 28%;display:block;filter:saturate(.7) brightness(.82) contrast(1.06)}
-.hero figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--dark) 0%,rgba(26,25,24,.92) 16%,rgba(26,25,24,.55) 32%,rgba(26,25,24,0) 54%),linear-gradient(0deg,var(--dark) 0%,rgba(26,25,24,0) 22%),linear-gradient(180deg,rgba(26,25,24,.55) 0%,rgba(26,25,24,0) 18%)}
-@media(max-width:900px){.hero{display:flex;flex-direction:column}.hero figure{position:relative;order:-1;width:100%;aspect-ratio:4/5;max-height:600px}.hero figure::after{background:linear-gradient(0deg,var(--dark) 0%,rgba(26,25,24,0) 38%)}.hero .wrap{min-height:0;display:block;padding-top:0;margin-top:-40px}.hero .txt{width:auto}}
-.stats{padding:clamp(19.5px,2.2vw,28.8px) 0;border-top:1px solid var(--dline)}
-.stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.9vw,46.1px);align-items:start}
-.stats li{text-align:center}
-.stats b{display:flex;align-items:center;justify-content:center;gap:.18em;font-size:clamp(40.5px,4.3vw,57.6px);font-weight:800;letter-spacing:-.05em;line-height:1;font-variation-settings:"wdth" 85}
-.stats b small{font-size:.36em;font-weight:600;letter-spacing:-.01em;color:var(--red2);font-variation-settings:"wdth" 100}
-.stats span{display:block;margin:10px auto 0;font-size:16px;line-height:1.45;color:#dedbd7;max-width:28ch}
-@media(max-width:700px){.stats ul{grid-template-columns:1fr;gap:24px}}
+.hero .btn{margin-bottom:clamp(16px,2vw,22px)}
+.hero .meta{margin-bottom:clamp(16px,2vw,22px);color:#fff}
+.audience{padding:clamp(14px,1.8vw,20px) clamp(16px,2vw,22px);border:1px solid rgba(255,255,255,.18);border-radius:8px;background:rgba(255,255,255,.05)}
+.audience p{margin:0;font-size:clamp(15px,1.4vw,17px);color:var(--dmute);line-height:1.5}
+.hero-photo{margin:0;position:relative;overflow:hidden;max-width:600px;margin-left:auto;margin-right:auto;border-radius:8px}
+.hero-photo img{width:100%;height:auto;display:block;filter:saturate(.85) brightness(.88) contrast(1.04)}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--dark) 0%,rgba(26,25,24,0) 12%)}
+.hero-stats{padding:16px 0;border-top:1px solid var(--dline);border-bottom:1px solid var(--dline)}
+.hero-stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,32px);align-items:center}
+.hero-stats li{text-align:center;display:flex;align-items:center;justify-content:center;gap:12px}
+.hero-stats b{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variation-settings:"wdth" 85;white-space:nowrap;color:#fff}
+.hero-stats span{font-size:14px;line-height:1.35;color:#9a9895;text-align:left}
+.hero-brands{padding:clamp(20px,2.5vw,32px) 0}
+.hero-brands .eb{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dmute)}
+.hero-brands .lgw{margin-bottom:0}
+@media(max-width:900px){.hero .txt{max-width:none}.hero-photo{max-width:420px}}
+@media(max-width:600px){.hero-photo{max-width:320px}.hero-stats li{flex-direction:column;gap:2px}.hero-stats span{text-align:center}.hero-stats b{font-size:24px}}
 .desc h2{margin-bottom:22px}
 .desc .big{font-size:clamp(19.3px,1.9vw,24.6px);line-height:1.3;letter-spacing:-.02em;font-weight:600;margin:0;color:var(--ink)}
 .desc .lede{font-size:17px;margin-bottom:22px}
-.g4{list-style:none;margin:14px 0 26px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.g4 li{border:1px solid var(--line);border-radius:8px;padding:18px 18px 18px 50px;position:relative;font-size:16px;line-height:1.45}
-.g4 li::before{content:"";position:absolute;left:20px;top:24px;width:12px;height:7px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg)}
-.desc .q2{margin:0;padding:clamp(22px,3vw,32px);background:var(--dark);color:#fff;border-radius:8px}
-.desc .q2 p{margin:0;font-size:clamp(18.4px,1.8vw,22px);line-height:1.3;letter-spacing:-.02em;font-weight:600;color:#fff}
-.desc .q2 p+p{margin-top:10px;font-weight:400;font-size:clamp(16px,1.5vw,18px);color:var(--dmute)}
-@media(max-width:600px){.g4{grid-template-columns:1fr;gap:8px}}
 .intro2 h2{max-width:24ch;margin-bottom:16px}
 .intro2 .lede{max-width:62ch;margin:0}
 .intro2 .lede b{color:var(--ink);font-weight:600}
@@ -126,86 +123,22 @@ body.lock{overflow:hidden}
 .year .when{display:block;font-size:14px;font-weight:700;letter-spacing:.01em;margin-bottom:6px;color:var(--ink);transition:color .35s}
 .year li:last-of-type.on .when{color:var(--red)}
 .year p{margin:0;font-size:16px;line-height:1.55;color:var(--mute);max-width:32ch}
-@media(max-width:760px){.year{grid-template-columns:1fr;gap:28px}.year li{padding:0 0 0 36px}.year .dot{top:1px}.year .fill{background:linear-gradient(180deg,#d9d6d2,var(--red));clip-path:inset(0 0 100% 0)}}
-.dbl{margin:clamp(36px,4.5vw,56px) 0 clamp(28px,3.5vw,40px);font-size:clamp(24px,2.8vw,36px);line-height:1.15;letter-spacing:-.028em;font-weight:800;max-width:26ch}
-@media(max-width:760px){.year{grid-template-columns:1fr;gap:22px}.year::before{left:7px;right:auto;top:8px;bottom:8px;width:2px;height:auto;background:linear-gradient(180deg,#d9d6d2,var(--red))}.year li{padding:0 0 0 32px}}
-.plan .lead{margin:0 0 16px;font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:#dedbd7;max-width:34ch}
-.plan .list{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
-.plan .list li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:center;font-size:16px;color:#a09c97}
-.plan .list li::before{content:"";width:12px;height:6px;margin-left:3px;margin-top:-3px;border-left:2px solid #6b6763;border-bottom:2px solid #6b6763;transform:rotate(-45deg)}
-.goalcard .plan h2{max-width:12ch}
-.goalcard .plan h2 .plus{color:var(--red2)}
-.goalcard .plan h2 .r{color:var(--red2)}
-.bridge{position:relative;max-width:46ch;margin:0 auto;padding:clamp(42px,4.3vw,57.6px) 0;text-align:center;font-size:clamp(17px,1.6vw,20px);line-height:1.5;color:var(--ink);font-weight:500}
-.bridge::before,.bridge::after{content:"";position:absolute;left:50%;width:2px;height:clamp(40px,4.4vw,60px);background:linear-gradient(var(--line),var(--red));transform:translateX(-1px)}
-.bridge::before{top:0;background:linear-gradient(rgba(175,27,13,0),var(--red))}
-.bridge::after{bottom:0;background:linear-gradient(var(--red),rgba(175,27,13,0))}
-.bridge{background:none}
-.bridge span{display:inline}
-.goalcard{background:var(--dark);color:#fff;border-radius:12px;padding:clamp(21px,2.9vw,40.3px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(24px,3.6vw,57.6px);align-items:start}
-.goalcard h2{font-size:clamp(31.3px,3.5vw,46.4px);line-height:1.04;letter-spacing:-.035em;font-weight:800;color:#fff;max-width:12ch}
-.goalcard h3{font-size:clamp(18px,1.7vw,21px);font-weight:600;letter-spacing:-.012em;line-height:1.35;color:#fff;margin-bottom:6px}
-.goalcard .hint{font-size:14px;color:var(--dmute);margin-bottom:16px}
-.tick{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.tick button{width:100%;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:center;text-align:left;font:inherit;font-size:16px;line-height:1.45;color:#f1efec;background:#232120;border:1px solid var(--dline);border-radius:6px;padding:14px 16px;cursor:pointer;transition:border-color .25s,background .25s}
-.tick button:hover{border-color:#4a4643}
-.tick button:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
-.tick .bx{width:22px;height:22px;border:1.5px solid #6b6763;border-radius:4px;position:relative;transition:background .2s,border-color .2s}
-.tick button[aria-pressed=true]{border-color:var(--red2);background:rgba(224,65,47,.1)}
-.tick button[aria-pressed=true] .bx{background:var(--red2);border-color:var(--red2)}
-.tick button[aria-pressed=true] .bx::after{content:"";position:absolute;left:5px;top:4px;width:10px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
-.score{margin:12px 0 0;font-size:15px;color:var(--dmute);min-height:1.5em}
-.score b{color:var(--red2)}
-@media(max-width:880px){.goalcard{grid-template-columns:1fr;gap:24px}}
-.fast{text-align:center}
-.fast .say{font-size:clamp(36.8px,5.1vw,67.2px);line-height:1;letter-spacing:-.045em;font-weight:800;color:var(--ink);margin:0 0 18px}
-.fast .t{margin:0;font-size:clamp(19px,1.9vw,23px);color:var(--ink);font-weight:600}
-.fast .last{margin:12px auto 0;max-width:56ch;color:var(--mute);font-size:18px}
-.persp h2{max-width:22ch;margin-bottom:clamp(36px,4.6vw,60px)}
-.persp .tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px);align-items:start}
-.persp .tl h3{margin:0 0 12px;font-size:clamp(22px,2.2vw,28px);font-weight:800;letter-spacing:-.03em;line-height:1.1;color:#fff}
-.persp .tl p{margin:0;font-size:16px;line-height:1.6;color:var(--dmute)}
-.persp .tl .then h3{color:#77736f}
-.persp .tl .then p{color:#8d8a86}
-.persp .tl .now h3{color:var(--red2)}
-.persp .tl .now p{color:#fff}
-.persp .key{margin:clamp(64px,8vw,112px) auto 0;text-align:center;max-width:860px}
-.persp .key .k{margin:0 auto;font-size:clamp(26px,3vw,38px);line-height:1.15;letter-spacing:-.03em;font-weight:800;color:#fff;max-width:26ch;text-wrap:balance}
-.persp .key .k em{font-style:normal;color:var(--red2)}
-.persp .key .q{margin:20px auto 0;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#e9e6e2;font-weight:600;max-width:46ch;text-wrap:balance}
-.persp .key .q .qm{color:var(--red2)}
-@media(max-width:800px){.persp h2{max-width:none}.persp .tl{grid-template-columns:1fr;gap:28px}.persp .key{text-align:left;margin-top:52px}.persp .key .k,.persp .key .q{margin-left:0}.persp .key .k em{display:block}}
-.sol h2{max-width:18ch}
-.sol .in{margin:0 0 18px;font-size:17px;color:var(--mute);max-width:52ch}
-.sol .in .prog{color:var(--ink)}
-.sol .chk{gap:12px;margin-bottom:clamp(24px,3vw,32px)}
-.sol .chk li{font-size:17px;color:var(--ink);font-weight:500}
-.sol .img{margin:0 0 clamp(22px,2.8vw,30px);padding-left:16px;border-left:2px solid var(--red);font-size:clamp(17px,1.6vw,19px);line-height:1.5;color:var(--mute);max-width:52ch}
-.trio{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:clamp(20px,2vw,26px);font-weight:800;letter-spacing:-.025em;line-height:1.2}
-.trio span:last-child{color:var(--red)}
-@media(max-width:880px){.sol h2{max-width:none}.sol .split{gap:22px}}
+@media(max-width:760px){.year{grid-template-columns:1fr;gap:22px}.year li{padding:0 0 0 32px}.year .dot{top:1px}.year .fill{background:linear-gradient(180deg,#d9d6d2,var(--red));clip-path:inset(0 0 100% 0)}.year::before{left:7px;right:auto;top:8px;bottom:8px;width:2px;height:auto;background:linear-gradient(180deg,#d9d6d2,var(--red))}}
 .trans{background:#f6f4f1}
 .trans h2{max-width:24ch;margin-bottom:clamp(21px,2.5vw,31.7px)}
 .ba{border-radius:8px;overflow:hidden;background:#fff;border:1px solid var(--line)}
 .ba .hd,.ba .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .ba .hd div{padding:16px clamp(18px,2.4vw,28px);font-size:14px;font-weight:700;letter-spacing:.02em}
-.ba .hd div:first-child{color:var(--mute);background:#fbfaf9}
-.ba .hd div:last-child{color:#fff;background:var(--dark)}
-.ba .hd div:last-child::before{content:"→ "}
+.ba .hd div:first-child{color:#fff;background:var(--red);font-weight:700}
+.ba .hd div:last-child{color:#fff;background:#1a7a3a}
+.ba .hd div:last-child::before{content:none}
 .ba .r div{padding:16px clamp(18px,2.4vw,28px);border-top:1px solid var(--line);font-size:16px;line-height:1.5}
-.ba .r div:first-child{color:#7a7773;background:#fbfaf9;display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
-.ba .r div:first-child::before{content:"";width:12px;height:12px;margin-top:.35em;background:linear-gradient(45deg,transparent 44%,#a9a5a0 44%,#a9a5a0 56%,transparent 56%),linear-gradient(-45deg,transparent 44%,#a9a5a0 44%,#a9a5a0 56%,transparent 56%)}
+.ba .r div:first-child{color:#7a3a3a;background:#fdf6f5;display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
+.ba .r div:first-child::before{content:"";width:12px;height:12px;margin-top:.35em;background:linear-gradient(45deg,transparent 44%,var(--red) 44%,var(--red) 56%,transparent 56%),linear-gradient(-45deg,transparent 44%,var(--red) 44%,var(--red) 56%,transparent 56%)}
 .ba .r div:last-child{color:var(--ink);font-weight:500;display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
-.ba .r div:last-child::before{content:"";width:12px;height:7px;margin-top:.45em;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg)}
+.ba .r div:last-child::before{content:"";width:12px;height:7px;margin-top:.45em;border-left:2px solid #1a7a3a;border-bottom:2px solid #1a7a3a;transform:rotate(-45deg)}
 .trans .end{margin:clamp(21px,2.5vw,28.8px) 0 0;font-size:clamp(20.2px,2.1vw,26.4px);font-weight:800;letter-spacing:-.025em;line-height:1.2}
-@media(max-width:640px){.ba .hd{display:none}.ba .r{grid-template-columns:1fr}.ba .r div:first-child{font-size:15px;padding-bottom:10px;border-top:1px solid var(--line)}.ba .r div:last-child{border-top:0;padding-top:10px;background:#fff;position:relative}.ba .r div:last-child::after{content:"";position:absolute;left:clamp(18px,2.4vw,28px);top:-7px;margin-left:4px;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fbfaf9}}
-.who2 h2{margin-bottom:20px}
-.who2 .chk{gap:0}
-.who2 .chk li{padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
-.who2 .chk li:first-child{border-top:1px solid var(--line)}
-.who2 .close{margin-top:clamp(21px,2.5vw,28.8px)}
-.who2 .close p{margin:0;color:var(--mute);font-size:18px}
-.who2 .close strong{display:block;margin-top:10px;font-size:clamp(19.3px,1.9vw,23.8px);line-height:1.3;letter-spacing:-.02em;font-weight:700;color:var(--ink)}
+@media(max-width:640px){.ba .hd{display:none}.ba .r{grid-template-columns:1fr}.ba .r div:first-child{font-size:15px;padding-bottom:10px;border-top:1px solid var(--line)}.ba .r div:last-child{border-top:0;padding-top:10px;background:#fff;position:relative}.ba .r div:last-child::after{content:"";position:absolute;left:clamp(18px,2.4vw,28px);top:-7px;margin-left:4px;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fdf6f5}}
 .testi{background:var(--dark);color:#fff}
 .testi .eb{margin:0 0 22px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dmute)}
 .lgw{overflow:hidden;padding:6px 0;margin-bottom:clamp(48px,6vw,80px)}
@@ -214,15 +147,14 @@ body.lock{overflow:hidden}
 .logos img:hover{transform:translateY(-2px)}
 .logos .dup{display:none}
 .testi h2{margin-bottom:clamp(32px,4vw,52px);max-width:22ch}
-.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,6vw,96px)}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,48px)}
+.tg .tc:nth-child(4){grid-column:1/2}.tg .tc:nth-child(5){grid-column:2/3}
 .tc{margin:0;display:flex;flex-direction:column}
-.tc .rz{margin:0 0 16px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red2)}
-.tc blockquote{margin:0 0 28px;font-size:clamp(21px,2.1vw,27px);line-height:1.35;letter-spacing:-.018em;font-weight:500;color:#fff}
-.tc figcaption{display:flex;align-items:center;gap:14px}
-.tc .av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid #4a4744;font-size:13px;font-weight:600;letter-spacing:.04em;color:#fff}
-.tc figcaption b{display:block;font-size:16px;font-weight:600;color:#fff;line-height:1.3}
-.tc figcaption div span{display:block;font-size:14px;color:var(--dmute)}
-.tc .more{margin:14px 0 0 58px;font-size:14px;line-height:1.55;color:#8d8a86}
+.tc blockquote{margin:0 0 20px;font-size:clamp(17px,1.5vw,20px);line-height:1.45;letter-spacing:-.018em;font-weight:500;color:#fff}
+.tc figcaption{display:flex;align-items:center;gap:14px;margin-top:auto}
+.tc .av{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid #4a4744;font-size:12px;font-weight:600;letter-spacing:.04em;color:#fff}
+.tc figcaption b{display:block;font-size:15px;font-weight:600;color:#fff;line-height:1.3}
+.tc figcaption div span{display:block;font-size:13px;color:var(--dmute)}
 @media(max-width:900px){
  .lgw{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
  .logos{justify-content:flex-start;gap:0;width:max-content;animation:lgm 28s linear infinite}
@@ -240,7 +172,7 @@ body.lock{overflow:hidden}
  .tdots i.on{background:var(--red2)}
 }
 @media(min-width:801px){.tdots{display:none}}
-@media(max-width:600px){.logos img{height:calc(var(--h)*.68)!important;margin-right:36px}.tc .more{margin-left:0}}
+@media(max-width:600px){.logos img{height:calc(var(--h)*.68)!important;margin-right:36px}}
 @media(prefers-reduced-motion:reduce){.logos{animation:none;flex-wrap:wrap;width:auto;justify-content:center;gap:20px 0}.logos .dup{display:none!important}}
 .agenda .side .meta{margin:22px 0 0;color:var(--ink)}
 .agcta{margin-top:clamp(30px,3.6vw,44px)}
@@ -248,29 +180,10 @@ body.lock{overflow:hidden}
 .agenda .side .meta span+span::before{background:var(--red)}
 .ag{list-style:none;margin:0;padding:0;display:grid;gap:clamp(24px,3vw,36px)}
 .agenda{--c:clamp(52px,5.5vw,72px)}
-.ag h3{display:flex;align-items:center;font-size:clamp(19px,1.8vw,23px);font-weight:700;letter-spacing:-.018em;line-height:1.2;margin-bottom:8px}
+.ag h3{display:flex;align-items:center;font-size:clamp(19px,1.8vw,23px);font-weight:700;letter-spacing:-.018em;line-height:1.2;margin-bottom:0}
 .ag .n{flex:none;width:var(--c);font-size:clamp(31.3px,2.6vw,35.2px);font-weight:300;line-height:.8;padding-top:.04em;letter-spacing:-.05em;color:var(--red)}
 .ag p{margin:0;color:var(--mute);padding-left:var(--c)}
 @media(max-width:480px){.agenda{--c:46px}}
-.meth h2{max-width:24ch;margin-bottom:14px}
-.meth .kick{font-size:clamp(17px,1.5vw,19px);color:var(--dmute);margin-bottom:clamp(24px,2.9vw,37.4px)}
-.meth .kick b{color:#fff}
-.meth .kick b i{font-style:normal;color:var(--red2)}
-.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:st}
-.phase{background:#232120;border:1px solid var(--dline);border-radius:8px;padding:clamp(22px,2.6vw,32px);position:relative;overflow:hidden}
-.phase .f{font-size:13px;font-weight:600;color:var(--dmute);letter-spacing:.02em}
-.phase h3{font-size:clamp(23.9px,2.5vw,31.7px);font-weight:800;letter-spacing:-.035em;margin:6px 0 22px;color:#fff}
-.phase h3 span{color:var(--red2)}
-.phase ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
-.phase li{counter-increment:st;display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px}
-.phase li::before{content:counter(st);font-size:28px;font-weight:300;line-height:1;letter-spacing:-.04em;color:var(--red2)}
-.phase li b{display:block;font-size:16px;font-weight:600;color:#fff;line-height:1.3;margin-bottom:4px}
-.phase li span{font-size:15px;line-height:1.5;color:var(--dmute)}
-.bar{display:flex;margin:18px 0 0;height:6px;border-radius:3px;overflow:hidden;gap:3px}
-.bar i{flex:1;background:#3a3735}.bar i.on{background:var(--red2)}
-.meth .note{margin:clamp(21px,2.5vw,28.8px) 0 0;max-width:62ch}
-.meth .end{margin:16px 0 0;font-size:clamp(20.2px,2.1vw,26.4px);font-weight:800;letter-spacing:-.025em;line-height:1.2;color:#fff}
-@media(max-width:900px){.phases{grid-template-columns:1fr}}
 .ben h2{margin-bottom:clamp(21px,2.5vw,31.7px);max-width:22ch}
 .bg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(21px,2.5vw,31.7px) clamp(28px,4vw,56px)}
 .bi{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
@@ -289,11 +202,10 @@ body.lock{overflow:hidden}
 .creds li{font-size:14px;font-weight:600;color:#fff;display:flex;gap:10px;align-items:center}
 .creds li::before{content:"";width:6px;height:6px;background:var(--red2)}
 .about .mission{margin-top:32px;font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:#fff;font-weight:500}
-@media(max-width:880px){.about .photo{max-width:480px}.about .photo.stick{position:relative;top:0}}
 @media(min-width:881px){.about .split{grid-template-columns:minmax(0,.72fr) minmax(0,1.25fr)}}
 .about .intro{font-size:clamp(18px,1.7vw,20px);color:#fff}
 .about .turn{color:#fff;font-weight:600;font-size:clamp(17px,1.6vw,19px)}
-@media(max-width:880px){.about .photo{max-width:none!important;margin:0 calc(clamp(15px,2.9vw,34.6px)*-1);height:310px;overflow:hidden}.about .photo img{height:100%;width:auto;max-width:100%;margin:0 auto;object-fit:contain;object-position:50% 0}}
+@media(max-width:880px){.about .photo{max-width:none;margin:0 calc(clamp(15px,2.9vw,34.6px)*-1);height:310px;overflow:hidden;position:relative;top:0}.about .photo img{height:100%;width:auto;max-width:100%;margin:0 auto;object-fit:contain;object-position:50% 0}}
 .final{background:linear-gradient(180deg,var(--dark) 0,#2e0d0a clamp(38px,3.8vw,52px),#4c0d08 clamp(70px,7vw,96px),#4c0d08 calc(100% - clamp(70px,7vw,96px)),#2e0d0a calc(100% - clamp(38px,3.8vw,52px)),var(--dark) 100%);color:#fff;padding-top:clamp(110px,11vw,150px)!important;padding-bottom:clamp(70px,7vw,96px)!important}
 .final .fg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
 .final h2{font-size:clamp(30px,3.2vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.12;margin:0 0 28px;max-width:16ch}
@@ -332,7 +244,7 @@ body.lock{overflow:hidden}
 
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top"><img src="img/logo-sorel.png" alt="Sorel Radu — Business Master Coach" width="155" height="30"></a>
-  <nav class="menu"><a href="#agenda">Agenda</a><a href="#metodologie">Metodologia</a><a href="#despre">Despre Sorel</a></nav>
+  <nav class="menu"><a href="#agenda">Agenda</a><a href="#despre">Despre Sorel</a></nav>
   <a class="btn" href="#inscriere">Rezervă-ți locul</a>
   <button class="burger" id="burger" aria-label="Deschide meniul" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div></header>
@@ -341,7 +253,6 @@ body.lock{overflow:hidden}
   <ul>
     <li><a href="#webinar">Webinarul</a></li>
     <li><a href="#agenda">Agenda</a></li>
-    <li><a href="#metodologie">Metodologia</a></li>
     <li><a href="#despre">Despre Sorel</a></li>
   </ul>
   <div class="bottom"><a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a><div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span>Online, LIVE</span></div></div>
@@ -350,20 +261,28 @@ body.lock{overflow:hidden}
 <section class="hero" id="top">
   <div class="wrap">
     <div class="txt">
+      <p class="hero-label">WEBINAR GRATUIT</p>
       <h1>În 2027, transformă-ți firma într-o afacere care crește <em>fără să depindă de tine</em></h1>
       <p class="sub">Descoperă cei 6 pași prin care, în 90 de zile, poți construi o echipă care ia decizii, își asumă responsabilități și livrează rezultate, fără să pierzi controlul asupra afacerii</p>
-      <div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span>Online, LIVE</span></div>
       <a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a>
+      <div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span>Online, LIVE</span></div>
+      <div class="audience"><p>Webinar pentru antreprenori, fondatori sau lideri de companii care coordonează echipe de 5–50 de oameni</p></div>
     </div>
   </div>
-  <figure><img src="img/hero-sorel.jpg" alt="Sorel Radu la biroul său" width="942" height="1409" fetchpriority="high"></figure>
-</section>
-<section class="dark stats">
-  <div class="wrap"><ul>
-    <li><b>30+</b><span>ani de experiență în management și antreprenoriat</span></li>
-    <li><b>12</b><span>afaceri fondate</span></li>
-    <li><b>100+</b><span>businessuri, antreprenori și manageri de top cu care am lucrat</span></li>
-  </ul></div>
+  <figure class="hero-photo"><img src="img/hero-sorel.jpg" alt="Sorel Radu la biroul său" width="942" height="1409" fetchpriority="high"></figure>
+  <div class="hero-stats">
+    <div class="wrap"><ul>
+      <li><b>30+</b><span>ani de experiență în management și antreprenoriat</span></li>
+      <li><b>12</b><span>afaceri fondate</span></li>
+      <li><b>100+</b><span>businessuri, antreprenori și manageri de top cu care am lucrat</span></li>
+    </ul></div>
+  </div>
+  <div class="hero-brands">
+    <div class="wrap">
+      <p class="eb">Lideri care au lucrat cu Sorel, de la</p>
+      <div class="lgw"><div class="logos"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="eJobs" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="Ubisoft" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="Microsoft" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="BCR" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="Publicis Groupe" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="FintechOS" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="NETOPIA Payments" style="--h:38px"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="" aria-hidden="true" class="dup" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="" aria-hidden="true" class="dup" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="" aria-hidden="true" class="dup" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="" aria-hidden="true" class="dup" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="" aria-hidden="true" class="dup" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="" aria-hidden="true" class="dup" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="" aria-hidden="true" class="dup" style="--h:38px"></div></div>
+    </div>
+  </div>
 </section>
 
 <section class="sec desc story" id="webinar">
@@ -378,24 +297,12 @@ body.lock{overflow:hidden}
       <li><span class="dot"></span><span class="when">Pe parcursul anului</span><p>Urgențele au devenit din nou prioritățile tale, iar deciziile au continuat să ajungă la tine</p></li>
       <li><span class="dot"></span><span class="when">La final de an</span><p>Timpul pentru lucrurile importante a rămas tot mai puțin</p></li>
     </ol>
-    <p class="dbl">Dacă afacerea ta s-ar dubla mâine, ai avea mai multă libertate sau <span class="hl">de două ori mai multe probleme?</span></p>
-    <div class="goalcard">
-      <div class="plan">
-        <p class="lead">Când îți faci planul de business pentru 2027, îți propun să treci pe listă încă un obiectiv</p>
-        <h2>Să reduci dependența afacerii <span class="r">de tine</span></h2>
-      </div>
-      <div>
-        <h3>Gândește-te la ultima săptămână de lucru. Câte dintre situațiile de mai jos îți sunt familiare?</h3>
-        <p class="hint">Bifează-le pe cele în care te regăsești</p>
-        <ul class="tick" id="tick"></ul>
-        <p class="score" id="score" aria-live="polite"></p>
-      </div>
-    </div>
-    <p class="bridge">Iar de multe ori te surprinzi spunând</p>
-    <div class="fast">
-      <p class="say"><span class="qm">„</span>Mai repede fac eu.<span class="qm">”</span></p>
-      <p class="t">Și, de cele mai multe ori, chiar ai dreptate. <span class="hl">Pe termen scurt</span></p>
-      <p class="last">Pentru că, de fiecare dată când preiei o problemă pe care ar putea să o rezolve cineva din echipa ta, câștigi puțin timp astăzi și îți aglomerezi agenda de mâine</p>
+    <div class="fast" style="text-align:center;margin-top:48px;padding-top:48px;border-top:1px solid #e8e6e3">
+      <p style="font-size:20px;font-weight:500;color:#5c5c5c;margin:0 0 12px">Ți se întâmplă și ție să spui des</p>
+      <p style="font-size:clamp(44px,6vw,64px);line-height:1.1;letter-spacing:-.045em;font-weight:800;color:#111;margin:0 0 24px"><span style="color:#af1b0d;font-weight:700">„</span>Mai repede fac eu<span style="color:#af1b0d;font-weight:700">&#x201D;</span><span style="color:#af1b0d;font-weight:700">?</span></p>
+      <p style="font-size:clamp(22px,3vw,28px);font-weight:600;color:#111;margin:0;line-height:1.3;letter-spacing:-.02em">Și, de cele mai multe ori, chiar ai dreptate.<br><span style="color:#af1b0d;font-weight:700;font-size:clamp(24px,3.2vw,30px)">Pe termen scurt.</span></p>
+      <p style="font-size:clamp(16px,1.4vw,18px);line-height:1.6;color:#555;margin:24px auto;max-width:760px">Pentru că, de fiecare dată când preiei o problemă pe care ar putea să o rezolve cineva din echipa ta, câștigi puțin timp astăzi și îți aglomerezi agenda de mâine.</p>
+      <p style="font-size:clamp(22px,2.5vw,30px);font-weight:700;line-height:1.25;letter-spacing:-.025em;color:#111;margin:0 auto;max-width:700px">Ce-ar fi dacă, în <span style="color:#af1b0d">următoarele 90 de zile</span>, ai începe să <span style="color:#af1b0d">transferi responsabilitatea către echipa ta</span>?</p>
     </div>
   </div>
 </section>
@@ -410,25 +317,7 @@ body.lock{overflow:hidden}
     </div>
     <div class="key">
       <p class="k">Același mod de lucru care te&#8209;a ajutat să construiești afacerea poate deveni, la un moment dat, <em>principala frână în dezvoltarea ei</em></p>
-      <p class="q"><span class="qm">„</span>Ce trebuie să schimb în felul în care îmi conduc afacerea ca să poată crește fără să-mi consume și mai mult timp?<span class="qm">”</span></p>
-    </div>
-  </div>
-</section>
-
-<section class="sec sol">
-  <div class="wrap split">
-    <h2 class="stick">Ce ar fi dacă, în următoarele 90 de zile, ai începe să schimbi regulile după care funcționează firma ta?</h2>
-    <div>
-      <p class="in">În webinarul <span class="prog">MORE BUSINESS<i>.</i> LESS YOU<i>.</i></span> îți voi prezenta metodologia în 6 pași prin care poți reduce dependența afacerii de implicarea ta zilnică. Vei descoperi cum să:</p>
-      <ul class="chk">
-        <li>Identifici deciziile care îți consumă timpul</li>
-        <li>Transferi responsabilitatea pentru rezultate</li>
-        <li>Stabilești ce poate decide fiecare manager fără să te consulte</li>
-        <li>Folosești obiectivele, indicatorii și întâlnirile de progres ca să știi când e nevoie să intervii și când poți lăsa echipa să decidă</li>
-      </ul>
-      <p class="img">Imaginează-ți o zi de lucru în care oamenii tăi vin cu soluții, managerii iau decizii, iar proiectele avansează și atunci când tu ești ocupat cu altceva</p>
-      <div class="trio"><span>Echipa crește</span><span>Afacerea crește</span><span>Tu alegi unde te implici</span></div>
-      <div class="ctaw"><a class="btn" href="#inscriere">Vreau să particip gratuit la webinar</a></div>
+      <p class="q"><span class="qm">„</span>Ce trebuie să schimb în felul în care îmi conduc afacerea ca să poată crește fără să-mi consume și mai mult timp?<span class="qm">&#x201D;</span></p>
     </div>
   </div>
 </section>
@@ -441,47 +330,33 @@ body.lock{overflow:hidden}
   </div>
 </section>
 
-<section class="sec who2">
-  <div class="wrap split">
-    <div class="stick">
-      <h2>Pentru cine am pregătit acest webinar?</h2>
-      <p class="lede">Dacă ești antreprenor, fondator sau lider de companie și coordonezi o echipă de 5–50 de oameni, te invit să vezi în câte dintre aceste situații te regăsești</p>
-    </div>
-    <div>
-      <ul class="chk">
-        <li>Ai construit o afacere stabilă, dar prea multe decizii depind în continuare de tine</li>
-        <li>Ai angajat manageri pentru a-ți elibera agenda, însă aceștia încă așteaptă aprobarea ta pentru majoritatea deciziilor importante</li>
-        <li>Ai încercat să delegi, dar ai ajuns de multe ori să refaci chiar tu ceea ce ai delegat</li>
-        <li>Îți dorești să crești cifra de afaceri în 2027, dar activitățile operaționale nu îți lasă suficient timp pentru dezvoltare</li>
-        <li>Vrei să responsabilizezi echipa, dar îți este teamă că vei pierde controlul asupra rezultatelor</li>
-        <li>Îți dorești ca succesul profesional să nu mai vină în detrimentul vieții personale</li>
-      </ul>
-      <div class="close"><p>Ai demonstrat deja că poți construi o afacere</p><strong>În 2027, următoarea provocare este să construiești o afacere care poate continua să se dezvolte și atunci când tu nu ești prezent</strong></div>
-      <div class="ctaw"><a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a></div>
-    </div>
-  </div>
-</section>
 
 <section class="sec testi" id="testimoniale">
   <div class="wrap">
-    <p class="eb">Lideri care au lucrat cu Sorel, de la</p>
-    <div class="lgw"><div class="logos"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="eJobs" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="Ubisoft" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="Microsoft" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="BCR" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="Publicis Groupe" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="FintechOS" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="NETOPIA Payments" style="--h:38px"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="" aria-hidden="true" class="dup" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="" aria-hidden="true" class="dup" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="" aria-hidden="true" class="dup" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="" aria-hidden="true" class="dup" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="" aria-hidden="true" class="dup" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="" aria-hidden="true" class="dup" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="" aria-hidden="true" class="dup" style="--h:38px"></div></div>
     <h2>Antreprenori care au schimbat modul în care își conduc afacerile</h2>
     <div class="tg">
       <figure class="tc">
-        <p class="rz">−30% timp petrecut în firmă</p>
-        <blockquote><span class="qm">„</span>Lucrând cu Sorel am devenit liderul care dă direcția echipei și i-am ajutat pe ei să crească.<span class="qm">”</span></blockquote>
+        <blockquote><span class="qm">&#x201E;</span>Lucrând cu Sorel am devenit liderul care dă direcția echipei și i-am ajutat pe ei să crească.<span class="qm">&#x201D;</span></blockquote>
         <figcaption><span class="av" aria-hidden="true">NV</span><div><b>Nicu Vasile</b><span>Companie de software, 50 de angajați</span></div></figcaption>
-        <p class="more">Redefinirea rolului său în companie · Mai mult timp dedicat direcțiilor strategice, în locul execuției</p>
       </figure>
       <figure class="tc">
-        <p class="rz">O echipă mai responsabilă și mai implicată</p>
-        <blockquote><span class="qm">„</span>Programul cu Sorel a avut un impact major. Am obținut o echipă mai implicată, procese interne mai clare și rezultate mai bune.<span class="qm">”</span></blockquote>
+        <blockquote><span class="qm">&#x201E;</span>Programul cu Sorel a avut un impact major. Am obținut o echipă mai implicată, procese interne mai clare și rezultate mai bune.<span class="qm">&#x201D;</span></blockquote>
         <figcaption><span class="av" aria-hidden="true">MC</span><div><b>Marius Comarniceanu</b><span>Companie de advertising, 6 angajați</span></div></figcaption>
-        <p class="more">Reducerea tensiunilor interne · Transferul activităților operaționale către echipă · Mai mult timp pentru dezvoltarea afacerii</p>
+      </figure>
+      <figure class="tc">
+        <blockquote><span class="qm">&#x201E;</span>În timpul sesiunilor de coaching cu Sorel nu e loc de găsit scuze și dat vina pe alții, ci e despre tine și ce pași concreți poți face astăzi, astfel încât mâine să ai rezultatele pe care ți le dorești.<span class="qm">&#x201D;</span></blockquote>
+        <figcaption><span class="av" aria-hidden="true">MN</span><div><b>Mihaela Nedelcu</b><span>Antreprenor și Culture Consultant, Identifire Austria</span></div></figcaption>
+      </figure>
+      <figure class="tc">
+        <blockquote><span class="qm">&#x201E;</span>Coachingul cu Sorel m-a ajutat să-mi regăsesc direcția, să-mi calibrez mindsetul și să fac, cu încredere, pasul cel mare către antreprenoriat.<span class="qm">&#x201D;</span></blockquote>
+        <figcaption><span class="av" aria-hidden="true">GD</span><div><b>Gramada Dan</b><span>Antreprenor, CEO, Advertising Sensei</span></div></figcaption>
+      </figure>
+      <figure class="tc">
+        <blockquote><span class="qm">&#x201E;</span>Părerea mea despre coaching în business este că te ajută să crești într-un an cât alții în zece. Pentru că beneficiezi de toată experiența, cărțile și metodele studiate de coach și, foarte important, aplicate pe nevoile tale!<span class="qm">&#x201D;</span></blockquote>
+        <figcaption><span class="av" aria-hidden="true">NG</span><div><b>Nicolae Georgescu</b><span>Engineering Manager, Microsoft</span></div></figcaption>
       </figure>
     </div>
-    <div class="tdots" aria-hidden="true"><i class="on"></i><i></i></div>
+    <div class="tdots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
     <div class="ctaw"><a class="btn" href="#inscriere">Vreau să descopăr metodologia</a></div>
   </div>
 </section>
@@ -497,24 +372,6 @@ body.lock{overflow:hidden}
   </div>
 </section>
 
-<section class="sec dark meth" id="metodologie">
-  <div class="wrap">
-    <h2>Cum poți transforma modul în care funcționează afacerea ta în următoarele 90 de zile?</h2>
-    <p class="kick"><b>MORE BUSINESS<i>.</i> LESS YOU<i>.</i></b> · 3 faze. 6 etape. 90 de zile</p>
-    <div class="phases" id="phases"></div>
-    <p class="note">În cadrul webinarului vei descoperi această metodologie și vei înțelege cum poți începe să o aplici în afacerea ta încă din primele luni ale anului 2027</p>
-    <p class="end">Tu dai direcția. <span class="hl">Echipa își asumă rezultatele</span></p>
-  </div>
-</section>
-
-<section class="sec ben">
-  <div class="wrap">
-    <h2>Ce vei obține concret din acest webinar?</h2>
-    <div class="bg" id="bg"></div>
-    <p class="goal2">Scopul acestui webinar este să începi anul cu o direcție clară despre cum să îți crești afacerea, <span class="hl">fără să îți crești și numărul orelor de muncă</span></p>
-    <div class="ctaw"><a class="btn" href="#inscriere">Vreau să particip gratuit</a></div>
-  </div>
-</section>
 
 <section class="sec dark about" id="despre">
   <div class="wrap split">
@@ -525,11 +382,20 @@ body.lock{overflow:hidden}
       <p>De peste 30 de ani construiesc și conduc afaceri și echipe de profesioniști. Am fondat <b>12 companii</b>, am condus echipe de la 8 la 100 de oameni și am gestionat businessuri cu cifre de afaceri anuale de până la <b>100 de milioane de euro</b>. În ultimii 10 ani am lucrat cu peste <b>100 de businessuri, antreprenori și manageri de top</b></p>
       <p>Știu cum e să simți că, dacă nu ești acolo, lucrurile nu se întâmplă. Mi-a luat timp să înțeleg că, rezolvând toate problemele, contribuiam chiar eu la dependența echipei de mine</p>
       <p class="turn">Când am început să construiesc o echipă capabilă să găsească soluțiile, mi-am redus timpul de lucru cu 30%</p>
-      <p class="pq"><span class="qm">„</span>Atât în business, cât și pe mare, un căpitan nu poate sta la cârmă 24 de ore din 24.<span class="qm">”</span></p>
+      <p class="pq"><span class="qm">„</span>Atât în business, cât și pe mare, un căpitan nu poate sta la cârmă 24 de ore din 24.<span class="qm">&#x201D;</span></p>
       <p class="mission">Astăzi, misiunea mea este să ajut antreprenorii să construiască astfel de echipe și să devină liderii care dau direcția, nu oamenii care rezolvă toate problemele</p>
       <p>Pentru că succesul unei afaceri nu ar trebui să vină în detrimentul vieții antreprenorului care a construit-o</p>
       <ul class="creds"><li>Business Master Coach</li><li>Master Certified Coach (MCC)</li><li>Certified NLP Trainer</li><li>RYA Offshore Yachtmaster</li><li>RYA Cruising Instructor</li></ul>
     </div>
+  </div>
+</section>
+
+<section class="sec ben">
+  <div class="wrap">
+    <h2>Ce vei obține concret din acest webinar?</h2>
+    <div class="bg" id="bg"></div>
+    <p class="goal2">Scopul acestui webinar este să începi anul cu o direcție clară despre cum să îți crești afacerea, <span class="hl">fără să îți crești și numărul orelor de muncă</span></p>
+    <div class="ctaw"><a class="btn" href="#inscriere">Vreau să particip gratuit</a></div>
   </div>
 </section>
 
@@ -579,20 +445,13 @@ p=Math.max(0,Math.min(1,p));const q=((1-p)*100).toFixed(2);fl.style.clipPath=geo
 const len=geo.v?c[2].y-c[0].y:c[2].x-c[0].x;
 dots.forEach((d,i)=>{const at=geo.v?c[i].y-c[0].y:c[i].x-c[0].x;d.parentElement.classList.toggle('on',p*len>=at-1);});};
 addEventListener('scroll',prog,{passive:true});addEventListener('resize',lay);new ResizeObserver(lay).observe(yr);lay();
-const sit=["Echipa vine la tine cu probleme și așteaptă soluții","Prea multe decizii au nevoie de aprobarea ta","Delegi sarcini, dar responsabilitatea rezultatului rămâne tot la tine","Îți începi ziua cu propriile priorități și o termini rezolvându-le pe ale altora","Chiar și în vacanță, rămâi conectat la ce se întâmplă în firmă"];
-const tk=document.getElementById('tick'),sc=document.getElementById('score');
-tk.innerHTML=sit.map((t,i)=>`<li><button type="button" aria-pressed="false" data-i="${i}"><span class="bx"></span><span>${t}</span></button></li>`).join('');
-const upd=()=>{const n=tk.querySelectorAll('[aria-pressed=true]').length;sc.innerHTML=n?`Te regăsești în <b>${n} din ${sit.length}</b> situații.${n>=3?' Webinarul acesta e pentru tine.':''}`:'';};
-tk.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');upd();});
 
-const ba=[["Echipa vine la tine cu probleme","Echipa propune soluții și își asumă rezultatele"],["Prea multe decizii așteaptă aprobarea ta","Managerii decid singuri, în limitele stabilite"],["Dezvoltarea firmei depinde de implicarea ta permanentă","Oamenii tăi preiau responsabilități și contribuie la creșterea firmei"],["Urgențele și activitățile zilnice îți ocupă agenda","Ai mai mult timp pentru strategie și noi oportunități"],["Verifici personal fiecare detaliu","Urmărești rezultatele prin obiective, indicatori și întâlniri de progres"],["Amâni timpul pentru tine și familie","Ai mai mult timp pentru viața personală și pasiunile tale"]];
+const ba=[["Echipa vine la tine cu probleme.","Echipa propune soluții și își asumă rezultatele."],["Dezvoltarea firmei depinde de implicarea ta permanentă.","Echipa ta preia responsabilități și contribuie la creșterea firmei."],["Urgențele și activitățile zilnice îți ocupă agenda.","Ai mai mult timp pentru strategie, noi oportunități și viața personală."],["Verifici mereu fiecare detaliu.","Urmărești rezultatele prin obiective, indicatori și întâlniri de progres."]];
 document.getElementById('ba').innerHTML=ba.map(r=>`<div class="r"><div>${r[0]}</div><div><span>${r[1]}</span></div></div>`).join('');
 
-const ag=[["Cât de dependentă este afacerea ta de tine la începutul anului 2027?","Vei face un test practic prin care vei identifica în ce măsură activitatea firmei depinde de intervențiile tale și ce impact are acest lucru asupra potențialului său de creștere"],["De ce, deși ai o echipă, continui să fii cel care rezolvă majoritatea problemelor","Vei descoperi cele două mecanisme care îți consumă timpul și care te împiedică să te ocupi de dezvoltarea afacerii: delegarea inversă și tirania urgentului"],["Cele 3 reguli de aur ale delegării funcționale","Vei învăța diferența dintre delegarea sarcinilor și delegarea rezultatelor și cum să le oferi oamenilor autoritatea, resursele și contextul necesare pentru a lua decizii"],["Capcana fondatorului și cum să o depășești în 2027","Vei înțelege de ce stilul de management care te-a ajutat să construiești afacerea poate fi exact ceea ce îi limitează dezvoltarea în prezent"],["Cele 4 schimbări de paradigmă necesare pentru a construi o echipă autonomă","Vei descoperi cum să treci de la control permanent la vizibilitate asupra rezultatelor, de la sarcini delegate la rezultate asumate și de la urgențe la priorități strategice"],["Planul în 6 etape pentru următoarele 90 de zile","Vei descoperi metodologia prin care poți reduce progresiv dependența firmei de tine, construind un sistem de management orientat spre autonomie și performanță"],["Cum să începi schimbarea chiar dacă nu ai timp","Vei înțelege cum să faci primii pași fără să aștepți ca agenda ta să devină mai liberă și cum să începi să recuperezi timp pentru obiectivele tale din 2027"]];
-document.getElementById('ag').innerHTML=ag.map((a,i)=>`<li><h3><span class="n">${i+1}</span><span>${a[0]}</span></h3><p>${a[1]}</p></li>`).join('');
+const ag=["Testul practic prin care vezi cât de mult depinde activitatea firmei de implicarea ta","Două mecanisme care îți consumă timpul și te împiedică să te ocupi de dezvoltarea afacerii","Trei reguli de aur ale delegării funcționale","Capcana fondatorului și cum o poți depăși în 2027","Cum să delegi sarcini și să păstrezi controlul asupra rezultatelor","Cum să construiești un sistem de management orientat spre autonomia echipei și performanță"];
+document.getElementById('ag').innerHTML=ag.map((a,i)=>`<li><h3><span class="n">${i+1}</span><span>${a}</span></h3></li>`).join('');
 
-const ph=[["Faza 1","Claritate",[["Radiografia organizației","Identifici unde și de ce depinde afacerea de tine"],["Tiparele de management și rolul tău","Înțelegi ce trebuie să schimbi în modul în care conduci echipa"]]],["Faza 2","Direcție",[["Noile niveluri de decizie și prioritățile tale","Stabilești ce responsabilități păstrezi și ce responsabilități poate prelua echipa"],["Sistemul de management prin OKR","Construiești un sistem bazat pe obiective și rezultate măsurabile, prin care păstrezi controlul asupra performanței"]]],["Faza 3","Acțiune",[["Leadership și delegare funcțională","Transferi progresiv responsabilitatea pentru rezultate către oamenii din echipă"],["Testul de autonomie","Verifici în practică în ce măsură echipa poate funcționa fără intervenția ta permanentă"]]]];
-document.getElementById('phases').innerHTML=ph.map((p,k)=>`<div class="phase"><div class="f">${p[0]}</div><h3>${p[1]}<span>.</span></h3><ol>${p[2].map(s=>`<li><div><b>${s[0]}</b><span>${s[1]}</span></div></li>`).join('')}</ol><div class="bar">${[0,1,2].map(j=>`<i class="${j<=k?'on':''}"></i>`).join('')}</div></div>`).join('');
 
 const bn=[["Claritate asupra situației actuale","din afacerea ta, printr-un test care te ajută să conștientizezi cât de mult depinde activitatea firmei de tine"],["O metodă de delegare","prin care îi ajuți pe oameni să își asume responsabilitatea pentru rezultatul muncii lor"],["Un plan pentru următoarele 90 de zile","care îți oferă direcția necesară pentru a începe construirea unei echipe autonome în 2027",1],["Principii de management orientate spre performanță","prin care vei înțelege cum să păstrezi controlul asupra afacerii fără să fii implicat în fiecare decizie",1],["Exemple concrete din experiența altor antreprenori","care au reușit să își responsabilizeze echipele și să își recâștige timpul pentru dezvoltarea afacerii",1],["Primii pași pe care îi poți face","chiar dacă agenda ta este deja plină"]];
 document.getElementById('bg').innerHTML=bn.map(b=>`<div class="bi"><div><b>${b[0]}${b[2]?",":""}</b><span>${b[1]}</span></div></div>`).join('');
