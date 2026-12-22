@@ -128,13 +128,12 @@ body.lock{overflow:hidden}
 .year p{margin:0;font-size:16px;line-height:1.55;color:var(--mute);max-width:32ch}
 @media(max-width:760px){.year{grid-template-columns:1fr;gap:28px}.year li{padding:0 0 0 36px}.year .dot{top:1px}.year .fill{background:linear-gradient(180deg,#d9d6d2,var(--red));clip-path:inset(0 0 100% 0)}}
 @media(max-width:760px){.year{grid-template-columns:1fr;gap:22px}.year::before{left:7px;right:auto;top:8px;bottom:8px;width:2px;height:auto;background:linear-gradient(180deg,#d9d6d2,var(--red))}.year li{padding:0 0 0 32px}}
-@media(max-width:880px){.fast{text-align:center}
 .fast .say{font-size:clamp(36.8px,5.1vw,67.2px);line-height:1;letter-spacing:-.045em;font-weight:800;color:var(--ink);margin:0 0 18px}
 .fast .t{margin:0;font-size:clamp(19px,1.9vw,23px);color:var(--ink);font-weight:600}
 .fast .last{margin:12px auto 0;max-width:56ch;color:var(--mute);font-size:18px}
-.persp h2{max-width:22ch;margin-bottom:clamp(36px,4.6vw,60px)}
-.persp .persp .persp .persp .persp .persp .persp .persp .persp .persp .persp .persp @media(max-width:1050px){.tg{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:800px){.persp h2{max-width:none}.persp @media(max-width:880px){.trans{background:#f6f4f1}
+@media(max-width:880px){.fast{text-align:center}}
+@media(max-width:1050px){.tg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.trans{background:#f6f4f1}
 .trans h2{max-width:24ch;margin-bottom:clamp(21px,2.5vw,31.7px)}
 .ba{border-radius:8px;overflow:hidden;background:#fff;border:1px solid var(--line)}
 .ba .hd,.ba .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -181,7 +180,7 @@ body.lock{overflow:hidden}
  .tdots i.on{background:var(--red2)}
 }
 @media(min-width:801px){.tdots{display:none}}
-@media(max-width:600px){.logos img{height:calc(var(--h)*.68)!important;margin-right:36px}.tc .more{margin-left:0}}
+@media(max-width:600px){.logos img{height:calc(var(--h)*.68)!important;margin-right:36px}}
 @media(prefers-reduced-motion:reduce){.logos{animation:none;flex-wrap:wrap;width:auto;justify-content:center;gap:20px 0}.logos .dup{display:none!important}}
 .agenda .side .meta{margin:22px 0 0;color:var(--ink)}
 .agcta{margin-top:clamp(30px,3.6vw,44px)}
@@ -193,7 +192,6 @@ body.lock{overflow:hidden}
 .ag .n{flex:none;width:var(--c);font-size:clamp(31.3px,2.6vw,35.2px);font-weight:300;line-height:.8;padding-top:.04em;letter-spacing:-.05em;color:var(--red)}
 .ag p{margin:0;color:var(--mute);padding-left:var(--c)}
 @media(max-width:480px){.agenda{--c:46px}}
-.bar i{flex:1;background:#3a3735}@media(max-width:900px){.phases{grid-template-columns:1fr}}
 .ben h2{margin-bottom:clamp(21px,2.5vw,31.7px);max-width:22ch}
 .bg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(21px,2.5vw,31.7px) clamp(28px,4vw,56px)}
 .bi{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px}
@@ -271,7 +269,6 @@ body.lock{overflow:hidden}
   <ul>
     <li><a href="#webinar">Webinarul</a></li>
     <li><a href="#agenda">Agenda</a></li>
-    <li></li>
     <li><a href="#despre">Despre Sorel</a></li>
   </ul>
   <div class="bottom"><a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a><div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span>Online, LIVE</span></div></div>
