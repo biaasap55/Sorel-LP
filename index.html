@@ -94,19 +94,28 @@ body.lock{overflow:hidden}
 .hero .meta{margin-bottom:clamp(16px,2vw,22px);color:#fff}
 .audience{padding:clamp(14px,1.8vw,20px) clamp(16px,2vw,22px);border:1px solid rgba(255,255,255,.18);border-radius:8px;background:rgba(255,255,255,.05)}
 .audience p{margin:0;font-size:clamp(15px,1.4vw,17px);color:var(--dmute);line-height:1.5}
-.hero-photo{margin:0;position:relative;overflow:hidden;max-width:600px;margin-left:auto;margin-right:auto;border-radius:8px}
-.hero-photo img{width:100%;height:auto;display:block;filter:saturate(.85) brightness(.88) contrast(1.04)}
-.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--dark) 0%,rgba(26,25,24,0) 12%)}
-.hero-stats{padding:16px 0;border-top:1px solid var(--dline);border-bottom:1px solid var(--dline)}
-.hero-stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,32px);align-items:center}
-.hero-stats li{text-align:center;display:flex;align-items:center;justify-content:center;gap:12px}
-.hero-stats b{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variation-settings:"wdth" 85;white-space:nowrap;color:#fff}
-.hero-stats span{font-size:14px;line-height:1.35;color:#9a9895;text-align:left}
-.hero-brands{padding:clamp(20px,2.5vw,32px) 0}
+.hero-frame{position:relative;max-width:600px;margin:0 auto;overflow:visible}
+.hero-frame::before{content:"";position:absolute;top:-8px;left:-8px;width:100px;height:140px;background:linear-gradient(135deg,var(--red2) 0%,transparent 60%);border-radius:12px 0 0 0;z-index:1;pointer-events:none}
+.hero-frame::after{content:"";position:absolute;bottom:30px;right:-8px;width:100px;height:140px;background:linear-gradient(-45deg,var(--red2) 0%,transparent 60%);border-radius:0 0 12px 0;z-index:1;pointer-events:none}
+.hero-photo{margin:0;position:relative;overflow:hidden;border-radius:12px;z-index:2}
+.hero-photo img{width:100%;height:auto;display:block}
+.hero-photo::after{content:"";position:absolute;inset:0;border-radius:12px;background:linear-gradient(0deg,rgba(10,8,7,.7) 0%,rgba(10,8,7,.15) 25%,transparent 45%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.hero-stats{position:relative;z-index:4;margin:-52px 16px 0;padding:0;background:rgba(30,28,27,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:14px;border:1px solid rgba(255,255,255,.1);overflow:hidden}
+.hero-stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.hero-stats li{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:clamp(14px,1.8vw,20px) clamp(10px,1.4vw,16px)}
+.hero-stats .hl-stat{position:relative;z-index:1}
+.hero-stats .hl-stat::before{content:"";position:absolute;inset:-2px -6px;background:linear-gradient(160deg,#5c1a14 0%,#8b1a10 40%,#af1b0d 70%,#7a1810 100%);border-radius:12px;transform:skewX(-4deg);z-index:-1;box-shadow:0 0 24px rgba(175,27,13,.3),inset 0 0 0 1px rgba(255,100,80,.15)}
+.hero-stats .ico{width:24px;height:24px;color:rgba(255,255,255,.55)}
+.hero-stats .hl-stat .ico{color:rgba(255,255,255,.8)}
+.hero-stats b{font-size:clamp(28px,3.2vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variation-settings:"wdth" 85;white-space:nowrap;color:#fff}
+.hero-stats span:not(.ico){font-size:12px;line-height:1.3;color:#9a9895;text-align:center}
+.hero-stats .hl-stat span:not(.ico){color:rgba(255,255,255,.75)}
+.hero-brands{padding:clamp(14px,1.8vw,22px) 0 clamp(8px,1vw,12px)}
 .hero-brands .eb{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dmute)}
 .hero-brands .lgw{margin-bottom:0}
-@media(max-width:900px){.hero .txt{max-width:none}.hero-photo{max-width:420px}}
-@media(max-width:600px){.hero-photo{max-width:320px}.hero-stats li{flex-direction:column;gap:2px}.hero-stats span{text-align:center}.hero-stats b{font-size:24px}}
+@media(min-width:1024px){.hero-frame{max-width:700px}}
+@media(max-width:900px){.hero .txt{max-width:none}.hero-frame{max-width:480px}}
+@media(max-width:600px){.hero-frame{max-width:none;margin:0 calc(clamp(15px,2.9vw,34.6px) * -1)}.hero-frame::before,.hero-frame::after{display:none}.hero-photo{border-radius:0}.hero-photo::after{border-radius:0}.hero-stats{margin:-48px 10px 0;border-radius:10px}.hero-stats b{font-size:clamp(22px,5.5vw,28px)}.hero-stats .ico{width:20px;height:20px}.hero-stats li{padding:12px 8px}.hero-stats span:not(.ico){font-size:11px}}
 .desc h2{margin-bottom:22px}
 .desc .big{font-size:clamp(19.3px,1.9vw,24.6px);line-height:1.3;letter-spacing:-.02em;font-weight:600;margin:0;color:var(--ink)}
 .desc .lede{font-size:17px;margin-bottom:22px}
@@ -206,7 +215,9 @@ body.lock{overflow:hidden}
 .about .intro{font-size:clamp(18px,1.7vw,20px);color:#fff}
 .about .turn{color:#fff;font-weight:600;font-size:clamp(17px,1.6vw,19px)}
 @media(max-width:880px){.about .photo{max-width:none;margin:0 calc(clamp(15px,2.9vw,34.6px)*-1);height:310px;overflow:hidden;position:relative;top:0}.about .photo img{height:100%;width:auto;max-width:100%;margin:0 auto;object-fit:contain;object-position:50% 0}}
-.final{background:linear-gradient(180deg,var(--dark) 0,#2e0d0a clamp(38px,3.8vw,52px),#4c0d08 clamp(70px,7vw,96px),#4c0d08 calc(100% - clamp(70px,7vw,96px)),#2e0d0a calc(100% - clamp(38px,3.8vw,52px)),var(--dark) 100%);color:#fff;padding-top:clamp(110px,11vw,150px)!important;padding-bottom:clamp(70px,7vw,96px)!important}
+.final{position:relative;background:#fff;color:#fff;padding-top:clamp(90px,9vw,120px)!important;padding-bottom:clamp(70px,7vw,96px)!important}
+.final::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#4c0d08 0,#4c0d08 calc(100% - clamp(70px,7vw,96px)),var(--dark) 100%);-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.03) 10px,rgba(0,0,0,.08) 20px,rgba(0,0,0,.18) 30px,rgba(0,0,0,.35) 40px,rgba(0,0,0,.55) 50px,rgba(0,0,0,.75) 60px,rgba(0,0,0,.9) 70px,#000 85px);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.03) 10px,rgba(0,0,0,.08) 20px,rgba(0,0,0,.18) 30px,rgba(0,0,0,.35) 40px,rgba(0,0,0,.55) 50px,rgba(0,0,0,.75) 60px,rgba(0,0,0,.9) 70px,#000 85px);z-index:0}
+.final>.wrap{position:relative;z-index:1}
 .final .fg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
 .final h2{font-size:clamp(30px,3.2vw,38px);font-weight:700;letter-spacing:-.03em;line-height:1.12;margin:0 0 28px;max-width:16ch}
 .final h2 .r{color:var(--red2)}
@@ -235,7 +246,7 @@ body.lock{overflow:hidden}
 .final .mark i{font-style:normal;color:#1a1918}
 @media(max-width:860px){.final .fg{grid-template-columns:1fr;gap:32px}.final .mark{order:-1;font-size:10.6vw;line-height:.92}.final .mark span{display:inline}.final h2{max-width:none}.final .btn{max-width:none}}
 @media(max-width:460px){.final .info li{padding:0 9px;gap:6px;font-size:13px}.final .info svg{width:16px;height:16px}.final .info .lv{font-size:11px;padding:2px 6px}}
-.foot{background:var(--dark);color:#8a8783;font-size:14px;padding:28px 0}
+.foot{background:var(--dark);color:#8a8783;font-size:14px;padding:28px 0;margin-top:-1px}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
 .foot img{height:26px;width:auto}
 </style>
@@ -245,7 +256,7 @@ body.lock{overflow:hidden}
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top"><img src="img/logo-sorel.png" alt="Sorel Radu — Business Master Coach" width="155" height="30"></a>
   <nav class="menu"><a href="#agenda">Agenda</a><a href="#despre">Despre Sorel</a></nav>
-  <a class="btn" href="#inscriere">Rezervă-ți locul</a>
+  <a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Rezervă-ți locul</a>
   <button class="burger" id="burger" aria-label="Deschide meniul" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div></header>
 <div class="mnav" id="mnav" role="dialog" aria-modal="true" aria-label="Meniu">
@@ -255,7 +266,7 @@ body.lock{overflow:hidden}
     <li><a href="#agenda">Agenda</a></li>
     <li><a href="#despre">Despre Sorel</a></li>
   </ul>
-  <div class="bottom"><a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a><div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span>Online, LIVE</span></div></div>
+  <div class="bottom"><a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Rezervă-ți locul gratuit</a><div class="meta"><span>19 ianuarie 2027</span><span>Ora 19:00</span><span>Online, LIVE</span></div></div>
 </div>
 
 <section class="hero" id="top">
@@ -264,18 +275,20 @@ body.lock{overflow:hidden}
       <p class="hero-label">WEBINAR GRATUIT</p>
       <h1>În 2027, transformă-ți firma într-o afacere care crește <em>fără să depindă de tine</em></h1>
       <p class="sub">Descoperă cei 6 pași prin care, în 90 de zile, poți construi o echipă care ia decizii, își asumă responsabilități și livrează rezultate, fără să pierzi controlul asupra afacerii</p>
-      <a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a>
-      <div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span>Online, LIVE</span></div>
+      <a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Rezervă-ți locul gratuit</a>
+      <div class="meta"><span>19 ianuarie 2027</span><span>Ora 19:00</span><span>Online, LIVE</span></div>
       <div class="audience"><p>Webinar pentru antreprenori, fondatori sau lideri de companii care coordonează echipe de 5–50 de oameni</p></div>
     </div>
   </div>
-  <figure class="hero-photo"><img src="img/hero-sorel.jpg" alt="Sorel Radu la biroul său" width="942" height="1409" fetchpriority="high"></figure>
-  <div class="hero-stats">
-    <div class="wrap"><ul>
-      <li><b>30+</b><span>ani de experiență în management și antreprenoriat</span></li>
-      <li><b>12</b><span>afaceri fondate</span></li>
-      <li><b>100+</b><span>businessuri, antreprenori și manageri de top cu care am lucrat</span></li>
-    </ul></div>
+  <div class="hero-frame">
+    <figure class="hero-photo"><picture><source media="(min-width:1024px)" srcset="img/hero-sorel-desktop.jpg"><img src="img/hero-sorel.jpg" alt="Sorel Radu la biroul său" width="942" height="1409" fetchpriority="high"></picture></figure>
+    <div class="hero-stats">
+      <ul>
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M12 12v.01"/></svg><b>30+</b><span>ani de experiență în management și antreprenoriat</span></li>
+        <li class="hl-stat"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg><b>12</b><span>afaceri fondate</span></li>
+        <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg><b>100+</b><span>businessuri, antreprenori și manageri de top cu care am lucrat</span></li>
+      </ul>
+    </div>
   </div>
   <div class="hero-brands">
     <div class="wrap">
@@ -297,30 +310,16 @@ body.lock{overflow:hidden}
       <li><span class="dot"></span><span class="when">Pe parcursul anului</span><p>Urgențele au devenit din nou prioritățile tale, iar deciziile au continuat să ajungă la tine</p></li>
       <li><span class="dot"></span><span class="when">La final de an</span><p>Timpul pentru lucrurile importante a rămas tot mai puțin</p></li>
     </ol>
-    <div class="fast" style="text-align:center;margin-top:48px;padding-top:48px;border-top:1px solid #e8e6e3">
-      <p style="font-size:20px;font-weight:500;color:#5c5c5c;margin:0 0 12px">Ți se întâmplă și ție să spui des</p>
-      <p style="font-size:clamp(44px,6vw,64px);line-height:1.1;letter-spacing:-.045em;font-weight:800;color:#111;margin:0 0 24px"><span style="color:#af1b0d;font-weight:700">„</span>Mai repede fac eu<span style="color:#af1b0d;font-weight:700">&#x201D;</span><span style="color:#af1b0d;font-weight:700">?</span></p>
-      <p style="font-size:clamp(22px,3vw,28px);font-weight:600;color:#111;margin:0;line-height:1.3;letter-spacing:-.02em">Și, de cele mai multe ori, chiar ai dreptate.<br><span style="color:#af1b0d;font-weight:700;font-size:clamp(24px,3.2vw,30px)">Pe termen scurt.</span></p>
-      <p style="font-size:clamp(16px,1.4vw,18px);line-height:1.6;color:#555;margin:24px auto;max-width:760px">Pentru că, de fiecare dată când preiei o problemă pe care ar putea să o rezolve cineva din echipa ta, câștigi puțin timp astăzi și îți aglomerezi agenda de mâine.</p>
-      <p style="font-size:clamp(22px,2.5vw,30px);font-weight:700;line-height:1.25;letter-spacing:-.025em;color:#111;margin:0 auto;max-width:700px">Ce-ar fi dacă, în <span style="color:#af1b0d">următoarele 90 de zile</span>, ai începe să <span style="color:#af1b0d">transferi responsabilitatea către echipa ta</span>?</p>
+    <div class="fast" style="text-align:center;position:relative;width:100vw;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;margin-top:48px;margin-bottom:calc(clamp(36px,4vw,57.6px) * -1);padding:clamp(36px,4vw,56px) clamp(15px,2.9vw,34.6px);background:#1a1918;border-radius:0">
+      <p style="font-size:20px;font-weight:500;color:#b0aeab;margin:0 0 12px">Ți se întâmplă și ție să spui des</p>
+      <p style="font-size:clamp(44px,6vw,64px);line-height:1.1;letter-spacing:-.045em;font-weight:800;color:#fff;margin:0 0 24px"><span style="color:#e0412f;font-weight:700">„</span>Mai repede fac eu<span style="color:#e0412f;font-weight:700">&#x201D;</span><span style="color:#e0412f;font-weight:700">?</span></p>
+      <p style="font-size:clamp(22px,3vw,28px);font-weight:600;color:#fff;margin:0;line-height:1.3;letter-spacing:-.02em">Și, de cele mai multe ori, chiar ai dreptate.<br><span style="color:#e0412f;font-weight:700;font-size:clamp(24px,3.2vw,30px)">Pe termen scurt.</span></p>
+      <p style="font-size:clamp(16px,1.4vw,18px);line-height:1.6;color:#b0aeab;margin:24px auto;max-width:760px">Pentru că, de fiecare dată când preiei o problemă pe care ar putea să o rezolve cineva din echipa ta, câștigi puțin timp astăzi și îți aglomerezi agenda de mâine.</p>
+      <p style="font-size:clamp(22px,2.5vw,30px);font-weight:700;line-height:1.25;letter-spacing:-.025em;color:#fff;margin:0 auto;max-width:700px">Ce-ar fi dacă, în <span style="color:#e0412f">următoarele 90 de zile</span>, ai începe să <span style="color:#e0412f">transferi responsabilitatea către echipa ta</span>?</p>
     </div>
   </div>
 </section>
 
-<section class="sec dark persp">
-  <div class="wrap">
-    <h2>Ai construit o afacere care a crescut. Dar a evoluat și <span class="hl">modul în care o conduci?</span></h2>
-    <div class="tl">
-      <div class="then"><h3>La început</h3><p>Implicarea ta în aproape toate deciziile a fost unul dintre motivele pentru care afacerea a avut succes. Cunoșteai fiecare client, fiecare proiect, fiecare problemă. Luai decizii rapid și știai exact ce se întâmplă în firmă</p></div>
-      <div><h3>Între timp</h3><p>Afacerea a crescut. Ai mai mulți oameni, mai mulți clienți și mai multe proiecte de gestionat</p></div>
-      <div class="now"><h3>Acum</h3><p>Multe dintre responsabilitățile pe care le aveai la început au rămas, în continuare, la tine</p></div>
-    </div>
-    <div class="key">
-      <p class="k">Același mod de lucru care te&#8209;a ajutat să construiești afacerea poate deveni, la un moment dat, <em>principala frână în dezvoltarea ei</em></p>
-      <p class="q"><span class="qm">„</span>Ce trebuie să schimb în felul în care îmi conduc afacerea ca să poată crește fără să-mi consume și mai mult timp?<span class="qm">&#x201D;</span></p>
-    </div>
-  </div>
-</section>
 
 <section class="sec trans">
   <div class="wrap">
@@ -357,7 +356,7 @@ body.lock{overflow:hidden}
       </figure>
     </div>
     <div class="tdots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
-    <div class="ctaw"><a class="btn" href="#inscriere">Vreau să descopăr metodologia</a></div>
+    <div class="ctaw"><a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Vreau să descopăr metodologia</a></div>
   </div>
 </section>
 
@@ -365,10 +364,10 @@ body.lock{overflow:hidden}
   <div class="wrap split">
     <div class="side stick">
       <h2>Ce vom discuta în webinar</h2>
-      <div class="meta"><span class="ph">[Data]</span><span class="ph">[Ora României]</span><span class="live">Online, LIVE</span></div>
+      <div class="meta"><span>19 ianuarie 2027</span><span>Ora 19:00</span><span class="live">Online, LIVE</span></div>
     </div>
     <div><ol class="ag" id="ag"></ol>
-    <div class="ctaw agcta"><a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a></div></div>
+    <div class="ctaw agcta"><a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Rezervă-ți locul gratuit</a></div></div>
   </div>
 </section>
 
@@ -378,10 +377,10 @@ body.lock{overflow:hidden}
     <div class="photo stick"><img loading="lazy" decoding="async" src="img/about-sorel.webp" alt="Sorel Radu" width="1000" height="926"></div>
     <div>
       <h2>Cine te va ghida în această transformare?</h2>
-      <p class="intro">Sunt Sorel Radu, <b>antreprenor, Business Advisor și Executive Coach</b>. Și <b>căpitan de vas</b></p>
-      <p>De peste 30 de ani construiesc și conduc afaceri și echipe de profesioniști. Am fondat <b>12 companii</b>, am condus echipe de la 8 la 100 de oameni și am gestionat businessuri cu cifre de afaceri anuale de până la <b>100 de milioane de euro</b>. În ultimii 10 ani am lucrat cu peste <b>100 de businessuri, antreprenori și manageri de top</b></p>
-      <p>Știu cum e să simți că, dacă nu ești acolo, lucrurile nu se întâmplă. Mi-a luat timp să înțeleg că, rezolvând toate problemele, contribuiam chiar eu la dependența echipei de mine</p>
-      <p class="turn">Când am început să construiesc o echipă capabilă să găsească soluțiile, mi-am redus timpul de lucru cu 30%</p>
+      <p class="intro">Sunt Sorel Radu, <b>antreprenor, Business Advisor și Executive Coach</b>. Și <b>căpitan de vas</b>.</p>
+      <p>De peste 30 de ani construiesc și conduc afaceri și echipe de profesioniști. Am fondat <b>12 companii</b>, am condus echipe de la 8 la 100 de oameni și am gestionat businessuri cu cifre de afaceri anuale de până la <b>100 de milioane de euro</b>. În ultimii 10 ani am lucrat cu peste <b>100 de businessuri, antreprenori și manageri de top</b>.</p>
+      <p>Știu cum e să simți că, dacă nu ești acolo, lucrurile nu se întâmplă. Mi-a luat timp să înțeleg că, rezolvând toate problemele, contribuiam chiar eu la dependența echipei de mine.</p>
+      <p class="turn">Când am început să construiesc o echipă capabilă să găsească soluțiile, mi-am redus timpul de lucru cu 30%.</p>
       <p class="pq"><span class="qm">„</span>Atât în business, cât și pe mare, un căpitan nu poate sta la cârmă 24 de ore din 24.<span class="qm">&#x201D;</span></p>
       <p class="mission">Astăzi, misiunea mea este să ajut antreprenorii să construiască astfel de echipe și să devină liderii care dau direcția, nu oamenii care rezolvă toate problemele</p>
       <p>Pentru că succesul unei afaceri nu ar trebui să vină în detrimentul vieții antreprenorului care a construit-o</p>
@@ -395,7 +394,7 @@ body.lock{overflow:hidden}
     <h2>Ce vei obține concret din acest webinar?</h2>
     <div class="bg" id="bg"></div>
     <p class="goal2">Scopul acestui webinar este să începi anul cu o direcție clară despre cum să îți crești afacerea, <span class="hl">fără să îți crești și numărul orelor de muncă</span></p>
-    <div class="ctaw"><a class="btn" href="#inscriere">Vreau să particip gratuit</a></div>
+    <div class="ctaw"><a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Vreau să particip gratuit</a></div>
   </div>
 </section>
 
@@ -411,11 +410,11 @@ body.lock{overflow:hidden}
         </div>
         <p class="push">Fă din <b>2027</b> anul în care afacerea ta crește, iar tu <b>îți recâștigi</b> timpul</p>
         <ul class="info">
-          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span class="ph">[Data]</span></li>
-          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span class="ph">[Ora României]</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>19 ianuarie 2027</span></li>
+          <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Ora 19:00</span></li>
           <li><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12.5" height="11" rx="2"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></svg><span>Online,</span><span class="lv">LIVE</span></li>
         </ul>
-        <a class="btn" href="#inscriere">Rezervă-ți locul gratuit</a>
+        <a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Rezervă-ți locul gratuit</a>
       </div>
       <p class="mark" aria-hidden="true"><span>MORE</span> <span>BUSINESS<i>.</i></span> <span class="ly">LESS</span> <span class="ly">YOU<i>.</i></span></p>
     </div>
