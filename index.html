@@ -102,21 +102,21 @@ body.lock{overflow:hidden}
 .hero-photo::after{content:"";position:absolute;inset:0;border-radius:12px;background:linear-gradient(0deg,rgba(10,8,7,.7) 0%,rgba(10,8,7,.15) 25%,transparent 45%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
 .hero-stats{position:relative;z-index:4;margin:-52px 16px 0;padding:0;background:rgba(30,28,27,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:14px;border:1px solid rgba(255,255,255,.1);overflow:hidden}
 .hero-stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
-.hero-stats li{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:clamp(14px,1.8vw,20px) clamp(10px,1.4vw,16px)}
+.hero-stats li{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:clamp(5px,.65vw,7px) clamp(10px,1.4vw,16px)}
 .hero-stats .hl-stat{position:relative;z-index:1}
 .hero-stats .hl-stat::before{content:"";position:absolute;inset:-2px -6px;background:linear-gradient(160deg,#5c1a14 0%,#8b1a10 40%,#af1b0d 70%,#7a1810 100%);border-radius:12px;transform:skewX(-4deg);z-index:-1;box-shadow:0 0 24px rgba(175,27,13,.3),inset 0 0 0 1px rgba(255,100,80,.15)}
 .hero-stats .ico{width:24px;height:24px;color:rgba(255,255,255,.55)}
 .hero-stats .hl-stat .ico{color:rgba(255,255,255,.8)}
 .hero-stats b{font-size:clamp(28px,3.2vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variation-settings:"wdth" 85;white-space:nowrap;color:#fff}
-.hero-stats span:not(.ico){font-size:12px;line-height:1.3;color:#9a9895;text-align:center}
+.hero-stats span:not(.ico){font-size:12px;line-height:1.25;color:#9a9895;text-align:center}
 .hero-stats .hl-stat span:not(.ico){color:rgba(255,255,255,.75)}
-.hero-brands{position:relative;z-index:5;padding:22px 0 22px;background:var(--dark)}
-.hero-brands .eb{display:none;margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dmute)}
+.hero-brands{position:relative;z-index:5;padding:12px 0 16px;background:var(--dark)}
+.hero-brands .eb{margin:0 0 19px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#bfbdb9;text-align:center}
 .hero-brands .lgw{margin-bottom:0;padding:0}
-@media(min-width:1024px){.hero>.wrap{position:relative;z-index:3;padding-top:clamp(60px,7vw,100px);padding-bottom:clamp(30px,3.5vw,48px)}.hero .txt{max-width:44%}.hero-frame{position:absolute;top:0;right:0;bottom:0;width:63.5%;max-width:980px;margin:0;padding:0;overflow:hidden;border-radius:0;z-index:1;background:var(--dark)}.hero-frame::before,.hero-frame::after{display:none}.hero-photo{border-radius:0;overflow:hidden;margin:0;height:100%}.hero-photo img{width:100%;height:auto;display:block;margin-top:-15.3%;object-fit:fill}.hero-photo::after{border-radius:0;inset:0;box-shadow:none;background:linear-gradient(90deg,var(--dark) 0%,rgba(26,25,24,.97) 12%,rgba(26,25,24,.88) 22%,rgba(26,25,24,.74) 32%,rgba(26,25,24,.56) 42%,rgba(26,25,24,.38) 52%,rgba(26,25,24,.22) 64%,rgba(26,25,24,.1) 78%,rgba(26,25,24,.04) 100%),linear-gradient(180deg,rgba(14,12,11,.3) 0%,rgba(14,12,11,.1) 20%,transparent 38%),linear-gradient(0deg,var(--dark) 0%,rgba(26,25,24,.9) 6%,rgba(26,25,24,.45) 14%,transparent 24%)}.hero-stats{position:relative;z-index:5;margin:0 auto;padding:0;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(30,28,27,.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);max-width:900px;overflow:hidden}.hero-brands{padding:30px 0 26px}}
+@media(min-width:1024px){.hero>.wrap{position:relative;z-index:3;padding-top:clamp(60px,7vw,100px);padding-bottom:clamp(30px,3.5vw,48px)}.hero .txt{max-width:44%}.hero-frame{position:absolute;top:0;right:0;bottom:0;width:63.5%;max-width:980px;margin:0;padding:0;overflow:hidden;border-radius:0;z-index:1;background:var(--dark)}.hero-frame::before,.hero-frame::after{display:none}.hero-photo{border-radius:0;overflow:hidden;margin:0;height:100%}.hero-photo img{width:100%;height:auto;display:block;margin-top:-1.1%;object-fit:fill}.hero-photo::after{border-radius:0;inset:0;box-shadow:none;background:linear-gradient(90deg,var(--dark) 0%,rgba(26,25,24,.97) 12%,rgba(26,25,24,.88) 22%,rgba(26,25,24,.74) 32%,rgba(26,25,24,.56) 42%,rgba(26,25,24,.38) 52%,rgba(26,25,24,.22) 64%,rgba(26,25,24,.1) 78%,rgba(26,25,24,.04) 100%),linear-gradient(180deg,rgba(14,12,11,.3) 0%,rgba(14,12,11,.1) 20%,transparent 38%),linear-gradient(0deg,var(--dark) 0%,rgba(26,25,24,.9) 6%,rgba(26,25,24,.45) 14%,transparent 24%)}.hero-stats{position:relative;z-index:5;margin:0 auto;padding:0;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(30,28,27,.85);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);max-width:900px;overflow:hidden}.hero-brands{padding:16px 0 20px}}
 @media(min-width:1024px) and (max-width:1279px){.hero-frame{width:62%}}
 @media(max-width:900px){.hero .txt{max-width:none}.hero-frame{max-width:480px}}
-@media(max-width:600px){.hero-frame{max-width:none;margin:0 calc(clamp(15px,2.9vw,34.6px) * -1)}.hero-frame::before,.hero-frame::after{display:none}.hero-photo{border-radius:0}.hero-photo::after{border-radius:0}.hero-stats{margin:-48px 10px 0;border-radius:10px}.hero-stats b{font-size:clamp(22px,5.5vw,28px)}.hero-stats .ico{width:20px;height:20px}.hero-stats li{padding:12px 8px}.hero-stats span:not(.ico){font-size:11px}}
+@media(max-width:600px){.hero-frame{max-width:none;margin:0 calc(clamp(15px,2.9vw,34.6px) * -1)}.hero-frame::before,.hero-frame::after{display:none}.hero-photo{border-radius:0}.hero-photo::after{border-radius:0}.hero-stats{margin:-48px 10px 0;border-radius:10px}.hero-stats b{font-size:clamp(22px,5.5vw,28px)}.hero-stats .ico{width:20px;height:20px}.hero-stats li{padding:6px 8px}.hero-stats span:not(.ico){font-size:11px}}
 .desc h2{margin-bottom:22px}
 .desc .big{font-size:clamp(19.3px,1.9vw,24.6px);line-height:1.3;letter-spacing:-.02em;font-weight:600;margin:0;color:var(--ink)}
 .desc .lede{font-size:17px;margin-bottom:22px}
@@ -148,14 +148,16 @@ body.lock{overflow:hidden}
 .ba .r div:last-child{color:var(--ink);font-weight:500;display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px}
 .ba .r div:last-child::before{content:"";width:12px;height:7px;margin-top:.45em;border-left:2px solid #1a7a3a;border-bottom:2px solid #1a7a3a;transform:rotate(-45deg)}
 .trans .end{margin:clamp(21px,2.5vw,28.8px) 0 0;font-size:clamp(20.2px,2.1vw,26.4px);font-weight:800;letter-spacing:-.025em;line-height:1.2}
+@media(min-width:641px){.trans .end{text-align:center}}
 @media(max-width:640px){.ba .hd{display:none}.ba .r{grid-template-columns:1fr}.ba .r div:first-child{font-size:15px;padding-bottom:10px;border-top:1px solid var(--line)}.ba .r div:last-child{border-top:0;padding-top:10px;background:#fff;position:relative}.ba .r div:last-child::after{content:"";position:absolute;left:clamp(18px,2.4vw,28px);top:-7px;margin-left:4px;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid #fdf6f5}}
 .testi{background:var(--dark);color:#fff}
 .testi .eb{margin:0 0 22px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dmute)}
-.lgw{overflow:hidden;padding:6px 0;margin-bottom:clamp(48px,6vw,80px)}
-.logos{display:flex;align-items:center;justify-content:space-between;gap:clamp(24px,3vw,44px)}
-.logos img{display:block;flex:none;width:auto;height:calc(var(--h)*.82);transition:transform .45s ease}
+.lgw{overflow:hidden;padding:6px 0;margin-bottom:clamp(48px,6vw,80px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.logos{display:flex;align-items:center;justify-content:flex-start;gap:0;width:max-content;animation:lgm 56s linear infinite}
+.logos img{display:block;flex:none;width:auto;height:calc(var(--h)*.82);margin-right:clamp(30px,3.4vw,52px);transition:transform .45s ease}
 .logos img:hover{transform:translateY(-2px)}
-.logos .dup{display:none}
+.logos img.mono{filter:brightness(0) invert(1);opacity:.9}
+.logos .dup{display:block}
 .testi h2{margin-bottom:clamp(32px,4vw,52px);max-width:22ch}
 .tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,48px)}
 .tg .tc:nth-child(4){grid-column:1/2}.tg .tc:nth-child(5){grid-column:2/3}
@@ -166,10 +168,8 @@ body.lock{overflow:hidden}
 .tc figcaption b{display:block;font-size:15px;font-weight:600;color:#fff;line-height:1.3}
 .tc figcaption div span{display:block;font-size:13px;color:var(--dmute)}
 @media(max-width:900px){
- .lgw{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
- .logos{justify-content:flex-start;gap:0;width:max-content;animation:lgm 28s linear infinite}
- .logos img{margin-right:44px}
- .logos .dup{display:block}
+ .logos{animation-duration:34s}
+ .logos img{margin-right:36px}
 }
 @keyframes lgm{to{transform:translateX(-50%)}}
 @media(max-width:800px){
@@ -211,6 +211,8 @@ body.lock{overflow:hidden}
 .creds{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;padding:0;list-style:none}
 .creds li{font-size:14px;font-weight:600;color:#fff;display:flex;gap:10px;align-items:center}
 .creds li::before{content:"";width:6px;height:6px;background:var(--red2)}
+@media(max-width:600px){.hero-brands .eb{font-size:11px;letter-spacing:.055em;margin-bottom:17px}}
+@media(max-width:600px){.creds{flex-direction:column;flex-wrap:nowrap;align-items:flex-start;gap:10px}}
 .about .mission{margin-top:32px;font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:#fff;font-weight:500}
 @media(min-width:881px){.about .split{grid-template-columns:minmax(0,.72fr) minmax(0,1.25fr)}}
 .about .intro{font-size:clamp(18px,1.7vw,20px);color:#fff}
@@ -282,7 +284,7 @@ body.lock{overflow:hidden}
     </div>
   </div>
   <div class="hero-frame">
-    <figure class="hero-photo"><img src="img/hero-sorel.jpg" alt="Sorel Radu la biroul său" width="942" height="1409" fetchpriority="high"></figure>
+    <figure class="hero-photo"><img src="img/hero-sorel.jpg" alt="Sorel Radu la biroul său" width="930" height="1257" fetchpriority="high"></figure>
   </div>
   <div class="hero-stats">
     <ul>
@@ -293,7 +295,8 @@ body.lock{overflow:hidden}
   </div>
   <div class="hero-brands">
     <div class="wrap">
-      <div class="lgw"><div class="logos"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="eJobs" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="Ubisoft" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="Microsoft" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="BCR" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="Publicis Groupe" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="FintechOS" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="NETOPIA Payments" style="--h:38px"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="" aria-hidden="true" class="dup" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="" aria-hidden="true" class="dup" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="" aria-hidden="true" class="dup" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="" aria-hidden="true" class="dup" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="" aria-hidden="true" class="dup" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="" aria-hidden="true" class="dup" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="" aria-hidden="true" class="dup" style="--h:38px"></div></div>
+      <p class="eb">Lideri din companii de top care au lucrat cu Sorel</p>
+      <div class="lgw"><div class="logos"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="Microsoft" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-samsung.svg" alt="Samsung" style="--h:23px"><img loading="lazy" decoding="async" src="img/brand-vodafone.svg" alt="Vodafone" style="--h:32px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="Ubisoft" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="Publicis Groupe" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="BCR" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-unicredit.svg" alt="UniCredit" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="FintechOS" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="NETOPIA Payments" style="--h:38px"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="eJobs" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-somet.svg" alt="Somet" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-agricloud.png" alt="AgriCloud" class="mono" style="--h:48px"><img loading="lazy" decoding="async" src="img/brand-microsoft.png" alt="" aria-hidden="true" class="dup" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-samsung.svg" alt="" aria-hidden="true" class="dup" style="--h:23px"><img loading="lazy" decoding="async" src="img/brand-vodafone.svg" alt="" aria-hidden="true" class="dup" style="--h:32px"><img loading="lazy" decoding="async" src="img/brand-ubisoft.svg" alt="" aria-hidden="true" class="dup" style="--h:46px"><img loading="lazy" decoding="async" src="img/brand-publicis.png" alt="" aria-hidden="true" class="dup" style="--h:54px"><img loading="lazy" decoding="async" src="img/brand-bcr.png" alt="" aria-hidden="true" class="dup" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-unicredit.svg" alt="" aria-hidden="true" class="dup" style="--h:30px"><img loading="lazy" decoding="async" src="img/brand-fintechos.png" alt="" aria-hidden="true" class="dup" style="--h:26px"><img loading="lazy" decoding="async" src="img/brand-netopia.png" alt="" aria-hidden="true" class="dup" style="--h:38px"><img loading="lazy" decoding="async" src="img/brand-ejobs.png" alt="" aria-hidden="true" class="dup" style="--h:34px"><img loading="lazy" decoding="async" src="img/brand-somet.svg" alt="" aria-hidden="true" class="dup" style="--h:31px"><img loading="lazy" decoding="async" src="img/brand-agricloud.png" alt="" aria-hidden="true" class="mono dup" style="--h:48px"></div></div>
     </div>
   </div>
 </section>
@@ -310,6 +313,7 @@ body.lock{overflow:hidden}
       <li><span class="dot"></span><span class="when">Pe parcursul anului</span><p>Urgențele au devenit din nou prioritățile tale, iar deciziile au continuat să ajungă la tine</p></li>
       <li><span class="dot"></span><span class="when">La final de an</span><p>Timpul pentru lucrurile importante a rămas tot mai puțin</p></li>
     </ol>
+    <div class="ctaw" style="text-align:center"><a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Rezervă-ți locul gratuit</a></div>
     <div class="fast" style="text-align:center;position:relative;width:100vw;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;margin-top:48px;margin-bottom:calc(clamp(36px,4vw,57.6px) * -1);padding:clamp(36px,4vw,56px) clamp(15px,2.9vw,34.6px);background:#1a1918;border-radius:0">
       <p style="font-size:20px;font-weight:500;color:#b0aeab;margin:0 0 12px">Ți se întâmplă și ție să spui des</p>
       <p style="font-size:clamp(44px,6vw,64px);line-height:1.1;letter-spacing:-.045em;font-weight:800;color:#fff;margin:0 0 24px"><span style="color:#e0412f;font-weight:700">„</span>Mai repede fac eu<span style="color:#e0412f;font-weight:700">&#x201D;</span><span style="color:#e0412f;font-weight:700">?</span></p>
@@ -325,6 +329,7 @@ body.lock{overflow:hidden}
     <h2 style="max-width:24ch">Ce-ar fi dacă, în <span class="hl">următoarele 90 de zile</span>, ai începe să <span class="hl">transferi responsabilitatea către echipa ta</span>?</h2>
     <p class="lede" style="margin:16px 0 clamp(21px,2.5vw,31.7px)">Iată cum ar putea arăta afacerea și viața ta după primele 90 de zile din 2027:</p>
     <div class="ba"><div class="hd"><div>Înainte</div><div>După 90 de zile</div></div><div id="ba"></div></div>
+    <div class="ctaw" style="text-align:center"><a class="btn" href="https://form.typeform.com/to/UmaNPYt0">Rezervă-ți locul gratuit</a></div>
     <p class="end">Aceeași afacere. Aceeași echipă. <span class="hl">Un alt mod de lucru.</span></p>
   </div>
 </section>
